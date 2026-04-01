@@ -1,0 +1,20 @@
+{
+    "name": "krxptonite-api",
+    "version": "1.0.0",
+    "main": "index.js",
+    "scripts": {
+        "start": "node index.js"
+    },
+    "description": "",
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "type": "commonjs",
+    "dependencies": {
+        "discord.js": "^14.26.0",
+        "dotenv": "^17.3.1",
+        "express": "^5.2.1",
+        "mongoose": "^9.3.3",
+        "node-fetch": "^3.3.2"
+    }
+}
